@@ -3,9 +3,21 @@ import { motion } from "framer-motion";
 
 export default function ProjectsSection() {
   const projects = [
-    { title: "WellnessZ SaaS Platform", category: "Full-Stack SaaS", desc: "A robust scalable platform designed for wellness coaching and management with real-time analytics and user onboarding flows." },
-    { title: "HealthTech Community App", category: "Mobile First", desc: "Community application facilitating fitness events, marathons, and healthy lifestyle adoptions for hundreds of active students." },
-    { title: "Corporate Wellness Dashboard", category: "Enterprise Solution", desc: "Premium B2B dashboard integrated with wearable tech APIs for tracking employee fitness metrics seamlessly." }
+    {
+      title: "WellnessZ",
+      category: "HealthTech SaaS",
+      desc: "A coach-first growth platform built to help wellness professionals manage clients, automate daily operations, and scale from scattered 1:1 workflows to structured coaching businesses.",
+    },
+    {
+      title: "WellnessZ Experts",
+      category: "Marketplace & Discovery",
+      desc: "A preventive health expert marketplace designed to improve visibility for dietitians, nutritionists, wellness coaches, and fitness professionals while helping more people discover the right expert support.",
+    },
+    {
+      title: "Corporate Wellness Solutions",
+      category: "B2B Preventive Health",
+      desc: "Wellness programs and digital systems created for companies, diagnostics, and healthcare partners to extend value beyond reports and bring preventive health into structured employee and patient journeys.",
+    }
   ];
 
   return (
@@ -18,7 +30,7 @@ export default function ProjectsSection() {
           viewport={{ once: true }}
           style={{ fontSize: "clamp(2.5rem, 5vw, 4rem)", marginBottom: "60px", fontFamily: "var(--font-outfit)" }}
         >
-          Featured <span style={{ color: "var(--accent)" }}>Projects</span>
+          Built for <span style={{ color: "var(--accent)" }}>Impact</span>
         </motion.h2>
 
         <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(300px, 1fr))", gap: "40px" }}>
@@ -37,7 +49,8 @@ export default function ProjectsSection() {
                 padding: "40px",
                 position: "relative",
                 overflow: "hidden",
-                cursor: "none"
+                cursor: "none",
+                backdropFilter: "blur(10px)"
               }}
               data-cursorable="true"
             >

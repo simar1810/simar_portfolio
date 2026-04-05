@@ -16,7 +16,7 @@ export default function Hero() {
           transition={{ duration: 0.6, delay: 0.2 }}
           style={{ fontSize: "1.2rem", fontWeight: "300", letterSpacing: "4px", color: "var(--accent)", marginBottom: "1rem", textTransform: "uppercase" }}
         >
-          Founder & CEO @ WellnessZ
+          Founder & CEO @WellnessZ
         </motion.h2>
         
         <motion.h1 
@@ -34,7 +34,7 @@ export default function Hero() {
           transition={{ duration: 0.8, delay: 0.6 }}
           style={{ fontSize: "1.2rem", color: "rgba(255,255,255,0.7)", maxWidth: "600px", margin: "0 auto 3rem auto" }}
         >
-          Revolutionizing the wellness coaching industry through design and technology in Amritsar and beyond.
+          Curious about building things. Building things. Building businesses.
         </motion.p>
 
         <motion.div initial={{ opacity: 0, y: 20 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.8, delay: 0.8 }}>

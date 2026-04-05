@@ -15,7 +15,7 @@ export default function SimarPage() {
       <Navbar />
       <div id="home">
         <Hero />
-      </div>
+      </div>x
       <AboutSection />
       <FoundersStory />
       <HorizontalScrollTimeline />

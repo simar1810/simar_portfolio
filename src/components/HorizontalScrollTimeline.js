@@ -22,20 +22,29 @@ export default function HorizontalScrollTimeline() {
 
           <div style={{ width: "80vw", maxWidth: "800px", height: "60vh", background: "var(--card-bg)", border: "1px solid var(--card-border)", borderRadius: "30px", display: "flex", flexDirection: "column", justifyContent: "center", padding: "50px", flexShrink: 0, position: "relative", overflow: "hidden", backdropFilter: "blur(10px)" }}>
             <h3 style={{ fontSize: "2rem", color: "var(--accent)", marginBottom: "10px" }}>01. The Beginning</h3>
-            <h2 style={{ fontSize: "4rem", fontFamily: "var(--font-outfit)", marginBottom: "20px" }}>WellnessZ</h2>
+            <h2 style={{ fontSize: "4rem", fontFamily: "var(--font-outfit)", marginBottom: "20px" }}>The Problem</h2>
             <p style={{ fontSize: "1.5rem", color: "rgba(255,255,255,0.7)", maxWidth: "500px", lineHeight: "1.6" }}>
-              Founded in 2023 in Amritsar with a vision to build a centralized hub for wellness coaching and holistic health transformation.
+              I saw a massive gap in the wellness industry. Talented coaches were changing lives, but most were still managing everything on WhatsApp, calls, spreadsheets, and scattered tools.
             </p>
             <div style={{ position: "absolute", top: "-50px", right: "-50px", width: "400px", height: "400px", background: "rgba(17,255,153,0.06)", borderRadius: "50%", filter: "blur(60px)", zIndex: -1 }} />
           </div>
 
           <div style={{ width: "80vw", maxWidth: "800px", height: "60vh", background: "var(--card-bg)", border: "1px solid var(--card-border)", borderRadius: "30px", display: "flex", flexDirection: "column", justifyContent: "center", padding: "50px", flexShrink: 0, position: "relative", overflow: "hidden", backdropFilter: "blur(10px)" }}>
-            <h3 style={{ fontSize: "2rem", color: "var(--accent)", marginBottom: "10px" }}>02. Growth</h3>
-            <h2 style={{ fontSize: "4rem", fontFamily: "var(--font-outfit)", marginBottom: "20px" }}>Impact & SaaS</h2>
-            <p style={{ fontSize: "1.5rem", color: "rgba(255,255,255,0.7)", maxWidth: "500px", lineHeight: "1.6" }}>
-              Scaled to a comprehensive SaaS platform organizing community-focused health events and empowering health professionals.
+            <h3 style={{ fontSize: "2rem", color: "var(--accent)", marginBottom: "10px" }}>02. The Build</h3>
+            <h2 style={{ fontSize: "4rem", fontFamily: "var(--font-outfit)", marginBottom: "20px" }}>WellnessZ</h2>
+            <p style={{ fontSize: "1.5rem", color: "rgba(255,255,255,0.7)", maxWidth: "560px", lineHeight: "1.6" }}>
+              So I built WellnessZ — a coach-first growth platform to help wellness professionals manage clients, automate operations, and grow from 1:1 coaching to scalable impact.
             </p>
             <div style={{ position: "absolute", top: "-50px", right: "-50px", width: "400px", height: "400px", background: "rgba(0,102,255,0.06)", borderRadius: "50%", filter: "blur(60px)", zIndex: -1 }} />
+          </div>
+
+          <div style={{ width: "80vw", maxWidth: "800px", height: "60vh", background: "var(--card-bg)", border: "1px solid var(--card-border)", borderRadius: "30px", display: "flex", flexDirection: "column", justifyContent: "center", padding: "50px", flexShrink: 0, position: "relative", overflow: "hidden", backdropFilter: "blur(10px)" }}>
+            <h3 style={{ fontSize: "2rem", color: "var(--accent)", marginBottom: "10px" }}>03. The Vision</h3>
+            <h2 style={{ fontSize: "4rem", fontFamily: "var(--font-outfit)", marginBottom: "20px" }}>Preventive Health at Scale</h2>
+            <p style={{ fontSize: "1.5rem", color: "rgba(255,255,255,0.7)", maxWidth: "560px", lineHeight: "1.6" }}>
+              This is bigger than software. The mission is to give preventive health more structure, visibility, and scale by empowering the people who guide healthier lives every day.
+            </p>
+            <div style={{ position: "absolute", top: "-50px", right: "-50px", width: "400px", height: "400px", background: "rgba(255,153,0,0.06)", borderRadius: "50%", filter: "blur(60px)", zIndex: -1 }} />
           </div>
 
           <div style={{ width: "80vw", maxWidth: "800px", height: "60vh", background: "var(--card-bg)", border: "1px solid var(--card-border)", borderRadius: "30px", display: "flex", flexDirection: "column", justifyContent: "center", padding: "50px", flexShrink: 0, position: "relative", overflow: "hidden", alignItems: "center", textAlign: "center", backdropFilter: "blur(10px)" }}>
@@ -44,7 +53,7 @@ export default function HorizontalScrollTimeline() {
               onMouseOver={(e) => { e.currentTarget.style.transform = "scale(1.05)"; }}
               onMouseOut={(e) => { e.currentTarget.style.transform = "scale(1)"; }}
             >
-              Let's Talk Business
+              LET’S BUILD TOGETHER
             </a>
             <div style={{ position: "absolute", bottom: "-100px", left: "50%", transform: "translateX(-50%)", width: "500px", height: "300px", background: "radial-gradient(ellipse at center, rgba(17,255,153,0.1) 0%, rgba(3,3,3,0) 70%)", zIndex: -1 }} />
           </div>

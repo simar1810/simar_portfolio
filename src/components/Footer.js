@@ -3,7 +3,8 @@ import { motion } from "framer-motion";
 
 export default function Footer() {
   return (
-    <footer id="contact" style={{ padding: "80px 5vw 40px", background: "rgba(0,0,0,0.5)", borderTop: "1px solid var(--card-border)", position: "relative", overflow: "hidden" }}>
+    <footer id="contact" style={{ padding: "80px 5vw 40px", background: "rgba(0,0,0,0.5)", borderTop: "1px solid var(--card-border)", position: "relative", overflow: "hidden",
+        backdropFilter: "blur(10px)" }}>
       <div style={{ maxWidth: "1200px", margin: "0 auto", textAlign: "center", position: "relative", zIndex: 10 }}>
         
         <motion.h2 
@@ -11,11 +12,11 @@ export default function Footer() {
           whileInView={{ opacity: 1, y: 0 }}
           style={{ fontSize: "clamp(2rem, 5vw, 3.5rem)", fontFamily: "var(--font-outfit)", marginBottom: "30px" }}
         >
-          Let's build something <span style={{ color: "var(--accent)" }}>extraordinary.</span>
+          Let’s build the future of <span style={{ color: "var(--accent)" }}>preventive health.</span>
         </motion.h2>
 
         <motion.a 
-          href="mailto:hello@wellnessz.com"
+          href="mailto:simarpreet@wellnessz.in"
           data-cursorable="true"
           initial={{ opacity: 0 }}
           whileInView={{ opacity: 1 }}
@@ -23,15 +24,16 @@ export default function Footer() {
           onMouseOver={(e) => e.target.style.color = "var(--accent)"}
           onMouseOut={(e) => e.target.style.color = "var(--foreground)"}
         >
-          hello@wellnessz.com
+          simarpreet@wellnessz.in
         </motion.a>
 
         <div style={{ display: "flex", justifyContent: "space-between", alignItems: "center", flexWrap: "wrap", gap: "20px", color: "rgba(255,255,255,0.5)", fontSize: "0.9rem" }}>
           <div>© {new Date().getFullYear()} Simarpreet Singh. All rights reserved.</div>
-          <div style={{ display: "flex", gap: "20px" }}>
+          <div style={{ display: "flex", gap: "20px", flexWrap: "wrap", justifyContent: "center" }}>
             <a data-cursorable="true" href="https://www.linkedin.com/in/simarpreet-singh-wellnessz/" target="_blank" rel="noopener noreferrer" style={{ color: "inherit", transition: "all 0.3s ease" }} onMouseOver={(e) => e.target.style.color = "var(--accent)"} onMouseOut={(e) => e.target.style.color = "inherit"}>LinkedIn</a>
-            <a data-cursorable="true" href="#" style={{ color: "inherit", transition: "all 0.3s ease" }} onMouseOver={(e) => e.target.style.color = "var(--accent)"} onMouseOut={(e) => e.target.style.color = "inherit"}>Twitter</a>
-            <a data-cursorable="true" href="#" style={{ color: "inherit", transition: "all 0.3s ease" }} onMouseOver={(e) => e.target.style.color = "var(--accent)"} onMouseOut={(e) => e.target.style.color = "inherit"}>GitHub</a>
+            <a data-cursorable="true" href="https://www.instagram.com/simar_x_preet/" target="_blank" rel="noopener noreferrer" style={{ color: "inherit", transition: "all 0.3s ease" }} onMouseOver={(e) => e.target.style.color = "var(--accent)"} onMouseOut={(e) => e.target.style.color = "inherit"}>Instagram</a>
+            <a data-cursorable="true" href="https://www.wellnessz.in/" target="_blank" rel="noopener noreferrer" style={{ color: "inherit", transition: "all 0.3s ease" }} onMouseOver={(e) => e.target.style.color = "var(--accent)"} onMouseOut={(e) => e.target.style.color = "inherit"}>Website</a>
+            <a data-cursorable="true" href="mailto:simarpreet@wellnessz.in" style={{ color: "inherit", transition: "all 0.3s ease" }} onMouseOver={(e) => e.target.style.color = "var(--accent)"} onMouseOut={(e) => e.target.style.color = "inherit"}>Email</a>
           </div>
         </div>
       </div>

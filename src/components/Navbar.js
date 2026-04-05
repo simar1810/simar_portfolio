@@ -37,7 +37,7 @@ export default function Navbar() {
       </div>
       
       <div style={{ display: "flex", gap: "30px", alignItems: "center" }}>
-        {["Home", "About", "Experience", "Projects"].map((item) => (
+        {["Home", "About"].map((item) => (
           <a 
             key={item} 
             href={`#${item.toLowerCase()}`}

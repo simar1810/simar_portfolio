@@ -17,14 +17,15 @@ export default function AppointmentSection() {
           padding: "80px 40px", 
           textAlign: "center", 
           position: "relative", 
-          overflow: "hidden" 
+          overflow: "hidden",
+          backdropFilter: "blur(10px)"
         }}
       >
         <h2 style={{ fontSize: "clamp(2.5rem, 5vw, 4rem)", marginBottom: "20px", fontFamily: "var(--font-outfit)", color: "var(--foreground)" }}>
-          Let's Build Something <span style={{ color: "var(--accent)" }}>Great</span>
+          Let’s Build the Future of <span style={{ color: "var(--accent)" }}>Preventive Health</span>
         </h2>
-        <p style={{ fontSize: "1.2rem", color: "rgba(255,255,255,0.7)", marginBottom: "50px", lineHeight: "1.6", maxWidth: "600px", margin: "0 auto 50px auto" }}>
-          Ready to transform your ideas into reality? Book a dedicated 1-on-1 session with me to discuss SaaS architecture, health-tech strategies, or community building.
+        <p style={{ fontSize: "1.2rem", color: "rgba(255,255,255,0.7)", marginBottom: "50px", lineHeight: "1.6", maxWidth: "650px", margin: "0 auto 50px auto" }}>
+          Whether you want to discuss WellnessZ, preventive health innovation, partnerships, health-tech systems, or founder-to-founder ideas, let’s connect and explore what we can build together.
         </p>
         
         <a 
@@ -46,7 +47,7 @@ export default function AppointmentSection() {
           onMouseOver={(e) => { e.currentTarget.style.transform = "scale(1.05)"; }}
           onMouseOut={(e) => { e.currentTarget.style.transform = "scale(1)"; }}
         >
-          Book an Appointment
+          Let’s Connect
         </a>
 
         {/* Glow effect */}

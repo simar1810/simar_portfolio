@@ -2,149 +2,223 @@
 import { motion } from "framer-motion";
 import Navbar from "@/components/Navbar";
 import CustomCursor from "@/components/CustomCursor";
-import Image from "next/image";
+import s from "./basic.module.css";
+
+const fadeUp = { initial: { opacity: 0, y: 30 }, whileInView: { opacity: 1, y: 0 }, viewport: { once: true } };
+const fadeLeft = { initial: { opacity: 0, x: -30 }, animate: { opacity: 1, x: 0 } };
+const fadeRight = { initial: { opacity: 0, x: 30 }, animate: { opacity: 1, x: 0 } };
+
+const identity = [
+  { label: "Name", value: "Anany Mehra aka Basic" },
+  { label: "Age", value: "22 (05/08/2003)" },
+  { label: "Location", value: "Punjab, India" },
+  { label: "Profession", value: "Entrepreneur" },
+  { label: "Role", value: "Co-Founder & CMO, WellnessZ" },
+  { label: "Education", value: "BBA" },
+];
+
+const expertise = [
+  { title: "Brand Positioning", desc: "Clear and relatable brand messaging that builds trust with wellness professionals across India." },
+  { title: "Marketing Strategy", desc: "Customer-first marketing strategies and customer journey mapping that drive real acquisition and retention." },
+  { title: "Customer Experience", desc: "Crafting seamless customer journeys and improving experience across all touchpoints." },
+  { title: "Growth Strategy", desc: "Long-term growth systems instead of one-time campaigns — scaling startups to new heights." },
+];
+
+const mindset = [
+  { title: "Action First, Clarity Later", desc: "Learning by doing and earning through experience. Clarity emerges after taking action." },
+  { title: "Real-World Exposure", desc: "Gaining insights through actual challenges rather than theoretical learning." },
+  { title: "Honest Communication", desc: "Values face-to-face communication and real conversations that drive growth." },
+  { title: "Creativity + Stability", desc: "Fostering innovation while maintaining a solid, structured foundation." },
+];
+
+const strengths = [
+  "Strong pattern recognition — spotting emerging trends",
+  "Excellent strategic thinking and originality",
+  "Strong intuition for customer needs",
+  "Understanding customer personas and iterating on feedback",
+  "Mastery of core marketing concepts",
+];
+
+const softSkills = [
+  "Communication — articulating ideas and connecting effectively",
+  "Patience — taking time for strategic decisions",
+  "Humbleness — valuing others' input and learning from every situation",
+  "Works best with visibility and accountability",
+  "Thrives in environments that offer real feedback",
+];
+
+const values = [
+  { icon: "💡", title: "Creativity", desc: "Creativity in everything and a solid foundation of stability." },
+  { icon: "🔍", title: "Curiosity", desc: "Driven by recognition and curiosity, wanting to always learn and grow." },
+  { icon: "🚀", title: "Innovation", desc: "The urge to build innovative solutions and create lasting impact." },
+  { icon: "🤝", title: "Trust", desc: "A customer-centric mindset focused on trust — always prioritizing client needs." },
+];
 
 export default function BasicPage() {
-  const highlights = [
-    { title: "WellnessZ Platform", desc: "Revolutionary platform designed for holistic wellness coaching and transformation." },
-    { title: "Decode Diabetes Reversal", desc: "Science-backed metabolic protocols to stabilize blood sugar and optimize habits." },
-    { title: "Growth & Strategy", desc: "Scaling digital health-tech startups from the ground up." }
-  ];
-
   return (
     <main style={{ minHeight: "100vh", background: "var(--background)", color: "var(--foreground)", position: "relative" }}>
       <CustomCursor />
       <Navbar />
-      
-      {/* Hero Section with Photo */}
-      <section style={{ padding: "150px 5vw 100px", minHeight: "80vh", display: "flex", flexDirection: "column", justifyContent: "center" }}>
-        <div style={{ maxWidth: "1200px", margin: "0 auto", width: "100%", display: "flex", gap: "60px", alignItems: "center", flexWrap: "wrap" }}>
-          
-          {/* Photo Column */}
-          <motion.div 
-            initial={{ opacity: 0, x: -30 }}
-            animate={{ opacity: 1, x: 0 }}
-            transition={{ duration: 0.8 }}
-            style={{ flex: "1 1 350px", position: "relative" }}
-          >
-            <div style={{ 
-              position: "relative",
-              width: "100%", 
-              aspectRatio: "3/4", 
-              borderRadius: "20px", 
-              overflow: "hidden",
-              boxShadow: "0 20px 40px rgba(0,0,0,0.4)"
-            }}>
-              {/* Note: User must supply anany-portrait.png in public folder */}
-              <img 
-                src="/anany-portrait.png" 
-                alt="Anany Mehra" 
-                style={{ width: "100%", height: "100%", objectFit: "cover", backgroundColor: "#111" }}
-              />
-              <div style={{
-                position: "absolute",
-                bottom: 0,
-                left: 0,
-                right: 0,
-                padding: "20px",
-                background: "linear-gradient(to top, rgba(0,0,0,0.8), transparent)",
-                color: "#fff"
-              }}>
-                <h3 style={{ fontSize: "1.5rem", fontWeight: "600", color: "var(--accent)" }}>Innovator & Builder</h3>
+
+      {/* ===== HERO ===== */}
+      <section className={s.hero}>
+        <div className={s.heroInner}>
+          <motion.div {...fadeLeft} transition={{ duration: 0.8 }} className={s.heroPhoto}>
+            <div className={s.photoFrame}>
+              <img src="/anany-potrait.png" alt="Anany Mehra — Co-Founder of WellnessZ" />
+              <div className={s.photoOverlay}>
+                <h3>Co-Founder & CMO</h3>
               </div>
             </div>
           </motion.div>
 
-          {/* Text Column */}
-          <motion.div
-            initial={{ opacity: 0, x: 30 }}
-            animate={{ opacity: 1, x: 0 }}
-            transition={{ duration: 0.8, delay: 0.2 }}
-            style={{ flex: "1 1 500px" }}
-          >
-            <h3 style={{ color: "var(--accent)", fontSize: "1.2rem", letterSpacing: "3px", textTransform: "uppercase", marginBottom: "20px", fontWeight: "700" }}>
-              Anany Mehra
-            </h3>
-            <h1 style={{ fontSize: "clamp(3rem, 6vw, 5rem)", fontFamily: "var(--font-outfit)", lineHeight: "1.1", marginBottom: "30px" }}>
-              Simplifying <span style={{ color: "var(--accent)" }}>Health</span> & Wellness.
+          <motion.div {...fadeRight} transition={{ duration: 0.8, delay: 0.2 }} className={s.heroText}>
+            <p className={s.heroLabel}>Anany Mehra aka Basic</p>
+            <h1 className={s.heroTitle}>
+              Building <span>Trust</span> in<br />Wellness.
             </h1>
-            <p style={{ fontSize: "1.2rem", color: "rgba(255,255,255,0.7)", maxWidth: "700px", lineHeight: "1.6", marginBottom: "40px" }}>
-              As the Co-founder of WellnessZ, I am on a mission to bridge the gap between clinical data and daily habits. We leverage community and expert coaching to help people rewrite their lifestyle script and live healthier, more vibrant lives.
+            <p className={s.heroDesc}>
+              Co-Founder & Chief Marketing Officer of WellnessZ — a wellness-tech platform designed to help health coaches, dietitians, nutritionists, and fitness professionals manage clients and grow their businesses with simple, effective technology.
             </p>
-            
-            <div style={{ display: "flex", gap: "15px", flexWrap: "wrap" }}>
-              {["Growth Marketing", "Metabolic Health", "Biohacking", "Digital Strategy"].map((skill, index) => (
-                <motion.span 
-                  key={index}
-                  whileHover={{ scale: 1.05, backgroundColor: "var(--accent)", color: "#000" }}
-                  style={{ 
-                    padding: "10px 20px", 
-                    background: "var(--card-bg)", 
-                    border: "1px solid var(--card-border)", 
-                    borderRadius: "20px",
-                    fontSize: "0.9rem",
-                    transition: "all 0.3s ease"
-                  }}
-                >
-                  {skill}
-                </motion.span>
+            <div className={s.tagRow}>
+              {["Marketing Strategy", "Customer Experience", "Brand Trust", "Growth Systems"].map((t, i) => (
+                <span key={i} className={s.tag}>{t}</span>
               ))}
             </div>
           </motion.div>
-
         </div>
+        <div className={s.heroBlob} />
       </section>
 
-      {/* Highlights Section */}
-      <section style={{ padding: "50px 5vw 100px", minHeight: "80vh" }}>
-        <div style={{ maxWidth: "1200px", margin: "0 auto" }}>
-          <motion.h2 
-            initial={{ opacity: 0, y: 30 }}
-            whileInView={{ opacity: 1, y: 0 }}
-            viewport={{ once: true }}
-            style={{ fontSize: "clamp(2.5rem, 5vw, 4rem)", marginBottom: "60px", fontFamily: "var(--font-outfit)" }}
-          >
-            Key <span style={{ color: "var(--accent)" }}>Highlights</span>
-          </motion.h2>
-
-          <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(300px, 1fr))", gap: "40px" }}>
-            {highlights.map((item, i) => (
-              <motion.div 
-                key={i}
-                initial={{ opacity: 0, y: 50 }}
-                whileInView={{ opacity: 1, y: 0 }}
-                viewport={{ once: true }}
-                transition={{ delay: i * 0.2, duration: 0.6 }}
-                whileHover={{ y: -10 }}
-                style={{
-                  background: "var(--card-bg)",
-                  border: "1px solid var(--card-border)",
-                  borderRadius: "20px",
-                  padding: "40px",
-                  position: "relative",
-                  overflow: "hidden"
-                }}
-              >
-                <div style={{ color: "var(--accent)", fontSize: "2rem", marginBottom: "20px", fontFamily: "var(--font-outfit)", fontWeight: "bold" }}>
-                  0{i + 1}
-                </div>
-                <h3 style={{ fontSize: "1.8rem", marginBottom: "20px", color: "var(--foreground)" }}>{item.title}</h3>
-                <p style={{ color: "rgba(255,255,255,0.7)", lineHeight: "1.6", fontSize: "1.1rem" }}>
-                  {item.desc}
-                </p>
-                <div style={{ position: "absolute", bottom: "-30px", right: "-30px", width: "150px", height: "150px", background: "rgba(163, 230, 53, 0.05)", borderRadius: "50%", filter: "blur(30px)", pointerEvents: "none" }} />
+      {/* ===== IDENTITY ===== */}
+      <section className={s.identity}>
+        <div className={s.sectionInner}>
+          <motion.h2 {...fadeUp}>Basic <span>Identity</span></motion.h2>
+          <div className={s.idGrid}>
+            {identity.map((item, i) => (
+              <motion.div key={i} {...fadeUp} transition={{ delay: i * 0.08, duration: 0.5 }} className={s.idCard}>
+                <div className={s.label}>{item.label}</div>
+                <div className={s.value}>{item.value}</div>
               </motion.div>
             ))}
           </div>
         </div>
       </section>
 
-      {/* Footer minimal */}
-      <footer style={{ padding: "50px 5vw", borderTop: "1px solid var(--card-border)", textAlign: "center", marginTop: "50px" }}>
-        <p style={{ color: "rgba(255,255,255,0.5)" }}>© 2026 Anany Mehra. Empowering Health Coaches.</p>
-        <div style={{ marginTop: "20px" }}>
-          <a href="https://www.linkedin.com/in/anany-mehra-612a71210/" target="_blank" rel="noopener noreferrer" style={{ color: "var(--accent)", textDecoration: "none", fontWeight: "bold" }}>Connect on LinkedIn</a>
+      {/* ===== EXPERTISE ===== */}
+      <section className={s.expertise}>
+        <div className={s.sectionInner}>
+          <motion.h2 {...fadeUp}>What He&apos;s <span>Known For</span></motion.h2>
+          <div className={s.expGrid}>
+            {expertise.map((item, i) => (
+              <motion.div key={i} {...fadeUp} transition={{ delay: i * 0.15, duration: 0.6 }} className={s.expCard}>
+                <div className={s.expNum}>0{i + 1}</div>
+                <h3>{item.title}</h3>
+                <p>{item.desc}</p>
+                <div className={s.expGlow} />
+              </motion.div>
+            ))}
+          </div>
         </div>
+      </section>
+
+      {/* ===== SKILLS ===== */}
+      <section className={s.skills}>
+        <div className={s.sectionInner}>
+          <motion.h2 {...fadeUp}>Skills & <span>Knowledge</span></motion.h2>
+          <div className={s.skillsLayout}>
+            <div className={s.skillCol}>
+              <motion.h3 {...fadeUp}>Core Strengths</motion.h3>
+              {strengths.map((sk, i) => (
+                <motion.div key={i} {...fadeUp} transition={{ delay: i * 0.08 }} className={s.skillItem}>
+                  <div className={s.skillDot} />
+                  <span>{sk}</span>
+                </motion.div>
+              ))}
+            </div>
+            <div className={s.skillCol}>
+              <motion.h3 {...fadeUp}>Soft Skills & Habits</motion.h3>
+              {softSkills.map((sk, i) => (
+                <motion.div key={i} {...fadeUp} transition={{ delay: i * 0.08 }} className={s.skillItem}>
+                  <div className={s.skillDot} />
+                  <span>{sk}</span>
+                </motion.div>
+              ))}
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* ===== MINDSET ===== */}
+      <section className={s.mindset}>
+        <div className={s.sectionInner}>
+          <motion.h2 {...fadeUp}>Work Style & <span>Mindset</span></motion.h2>
+          <div className={s.mindsetGrid}>
+            {mindset.map((item, i) => (
+              <motion.div key={i} {...fadeUp} transition={{ delay: i * 0.12, duration: 0.5 }} className={s.mindsetCard}>
+                <h4>{item.title}</h4>
+                <p>{item.desc}</p>
+              </motion.div>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      {/* ===== VALUES ===== */}
+      <section className={s.values}>
+        <div className={s.sectionInner}>
+          <motion.h2 {...fadeUp}>Values & <span>Motivations</span></motion.h2>
+          <div className={s.valuesGrid}>
+            {values.map((item, i) => (
+              <motion.div key={i} {...fadeUp} transition={{ delay: i * 0.1, duration: 0.5 }} className={s.valueCard}>
+                <div className={s.valueIcon}>{item.icon}</div>
+                <h4>{item.title}</h4>
+                <p>{item.desc}</p>
+              </motion.div>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      {/* ===== WELLNESSZ ===== */}
+      <section className={s.wellnessz}>
+        <div className={s.sectionInner}>
+          <motion.h2 {...fadeUp} style={{ textAlign: "center" }}>About <span>WellnessZ</span></motion.h2>
+          <motion.div {...fadeUp} transition={{ delay: 0.2 }} className={s.wzCard}>
+            <p>
+              WellnessZ is a wellness-tech platform built to empower health coaches, dietitians, nutritionists, and fitness professionals. It helps them manage clients, build communities, use technology easily, and scale their impact — all from one platform.
+            </p>
+            <p>
+              Under Anany&apos;s marketing leadership, WellnessZ continues to grow as a trusted platform in India&apos;s wellness space — prioritizing real impact and sustainable growth. With Simarpreet Singh leading technology and product vision, and Anany driving marketing and customer experience, WellnessZ stands on a strong and balanced foundation.
+            </p>
+            <div className={s.wzTags}>
+              {["Health Coaches", "Dietitians", "Nutritionists", "Fitness Professionals"].map((t, i) => (
+                <span key={i} className={s.tag}>{t}</span>
+              ))}
+            </div>
+          </motion.div>
+        </div>
+      </section>
+
+      {/* ===== CONTACT CTA ===== */}
+      <section className={s.cta} id="contact">
+        <div className={s.sectionInner}>
+          <motion.h2 {...fadeUp}>Connect with <span>Anany</span></motion.h2>
+          <motion.p {...fadeUp} transition={{ delay: 0.1 }} style={{ color: "rgba(255,255,255,0.6)", fontSize: "1.1rem", maxWidth: 600, margin: "0 auto" }}>
+            Reach out to discuss marketing strategy, customer experience, or building something meaningful in the wellness space.
+          </motion.p>
+          <motion.div {...fadeUp} transition={{ delay: 0.2 }} className={s.ctaLinks}>
+            <a href="https://www.linkedin.com/in/anany-mehra-612a71210/" target="_blank" rel="noopener noreferrer" className={s.ctaLink}>LinkedIn</a>
+            <a href="https://www.instagram.com/aur_basic/?hl=en" target="_blank" rel="noopener noreferrer" className={s.ctaLink}>Instagram</a>
+            <a href="https://www.threads.com/@aur_basic" target="_blank" rel="noopener noreferrer" className={s.ctaLink}>Threads</a>
+            <a href="mailto:anany@wellnessz.in" className={s.ctaLink}>Email</a>
+          </motion.div>
+        </div>
+      </section>
+
+      {/* ===== FOOTER ===== */}
+      <footer className={s.footer}>
+        <p>© {new Date().getFullYear()} Anany Mehra. Co-Founder & CMO, WellnessZ. All rights reserved.</p>
       </footer>
     </main>
   );

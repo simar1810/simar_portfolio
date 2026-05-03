@@ -12,7 +12,7 @@ export default function Navbar() {
   }, []);
 
   return (
-    <motion.nav 
+    <motion.nav
       initial={{ y: -100 }}
       animate={{ y: 0 }}
       transition={{ duration: 0.8 }}
@@ -32,14 +32,14 @@ export default function Navbar() {
         transition: "all 0.3s ease"
       }}
     >
-      <div style={{ fontSize: "1.5rem", fontWeight: "800", fontFamily: "var(--font-outfit)", color: "var(--foreground)" }}>
-        Wellness<span style={{ color: "var(--accent)" }}>Z</span>.
+      <div style={{ display: "flex", alignItems: "center" }}>
+        <img src="/logo_1.png" alt="WellnessZ" style={{ height: "200px", width: "auto", objectFit: "contain" }} />
       </div>
-      
+
       <div style={{ display: "flex", gap: "30px", alignItems: "center" }}>
         {["Home", "About"].map((item) => (
-          <a 
-            key={item} 
+          <a
+            key={item}
             href={`#${item.toLowerCase()}`}
             data-cursorable="true"
             style={{ fontSize: "1rem", color: "rgba(255,255,255,0.7)", transition: "color 0.3s ease" }}
@@ -49,7 +49,7 @@ export default function Navbar() {
             {item}
           </a>
         ))}
-        <a 
+        <a
           href="#contact"
           data-cursorable="true"
           style={{ padding: "10px 20px", border: "1px solid var(--accent)", borderRadius: "20px", color: "var(--accent)", transition: "all 0.3s ease" }}

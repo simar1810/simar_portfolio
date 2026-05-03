@@ -33,7 +33,7 @@ export default function Navbar() {
       }}
     >
       <div style={{ display: "flex", alignItems: "center" }}>
-        <img src="/logo_1.png" alt="WellnessZ" style={{ height: "200px", width: "auto", objectFit: "contain" }} />
+        <img src="/logo_2.png" alt="WellnessZ" style={{ height: "75px", width: "auto", objectFit: "contain" }} />
       </div>
 
       <div style={{ display: "flex", gap: "30px", alignItems: "center" }}>
